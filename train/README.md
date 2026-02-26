@@ -1,40 +1,57 @@
-# 🚢 Titanic Survival Analysis
+# 🚢 Titanic Survival Analysis (Advanced EDA Project)
 
 ## 📌 Project Overview
-This project performs Exploratory Data Analysis (EDA) on the Titanic dataset to identify factors that influenced passenger survival.
+This project performs in-depth Exploratory Data Analysis (EDA) on the Titanic dataset to identify the key factors influencing passenger survival.
 
-## 🛠 Tools Used
+## 🛠 Tools & Technologies
 - Python
 - Pandas
 - Matplotlib
 - Jupyter Notebook
 
-## 📊 Data Cleaning
+## 🧹 Data Cleaning
 - Filled missing Age values using mean imputation
 - Filled missing Embarked values using mode
 - Dropped Cabin column due to excessive missing values
 
-## 🔍 Key Insights
-- Overall survival rate was around 38%
-- Female passengers had significantly higher survival rates
-- First-class passengers had better survival probability
-- Smaller families had higher survival chances
+## 🔍 Exploratory Data Analysis
+Performed survival analysis based on:
+- Gender
+- Passenger Class
+- Age Groups
+- Fare Groups
+- Family Size
+- Solo vs Family travel
+
+## 📊 Key Findings
+- Female passengers had significantly higher survival rates.
+- First-class passengers were more likely to survive.
+- Higher ticket fares correlated with better survival probability.
+- Children had higher survival rates compared to adults.
+- Very large families had lower survival chances.
+
+## 🧠 Feature Engineering
+- Created AgeGroup feature
+- Created FareGroup using quantile binning
+- Engineered FamilySize and TravelType features
 
 ## 📈 Visualizations
-- Gender distribution
+- Survival rate by gender and class
 - Age distribution histogram
-- Survival rate by passenger class
+- Fare impact analysis
+- Correlation analysis
 
-## 🧠 Skills Demonstrated
-- Data Cleaning
-- Exploratory Data Analysis
+## 💡 Skills Demonstrated
+- Data Cleaning & Preprocessing
 - Feature Engineering
-- GroupBy operations
+- GroupBy Aggregations
+- Correlation Analysis
 - Data Visualization
+- Insight Generation
 
 ## 📂 Dataset
 Titanic dataset from Kaggle.
 
 ---
 
-👨‍💻 Developed as part of Data Analysis practice.
+👨‍💻 Developed as part of Data Analyst practice to strengthen EDA and analytical thinking skills.
